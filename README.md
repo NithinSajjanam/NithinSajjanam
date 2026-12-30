@@ -1,95 +1,46 @@
-<h1 align="center">👋 Hi, I'm Sajjanam Nityanandh</h1>
-<h3 align="center">💻 Full Stack Developer | AI Enthusiast | Cloud & Data Explorer</h3>
+# Sajjanam Nityanandh
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nityanandh-sajjanam-994543209/">LinkedIn</a> •
-  <a href="nnithin357@gmail.com">Email</a> •
-  <a href="https://nityanandh.netlify.app/">Portfolio</a>
-</p>
+**Full Stack Developer | React, Next.js, Node.js, TypeScript | Hyderabad, India**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+I build complete web applications — from idea and UI to APIs, database-ready backends and deployment. I am open to Full Stack and Front-End developer roles.
 
----
+[Portfolio](https://portfolio-woad-two-53.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nityanandh-sajjanam/) · [Email](mailto:sajjanamnityanandh@gmail.com)
 
-### 🚀 About Me
+## Tech stack
 
-I'm a passionate developer who thrives on building intelligent, scalable, and user-centric solutions. I bridge the gap between complex backend logic and elegant frontend experiences, with a keen interest in leveraging AI and cloud technologies to solve real-world problems.
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS
+- **Backend:** Node.js, Express, REST APIs, Python
+- **Data:** SQL, MongoDB, PostgreSQL-ready schemas
+- **Cloud & tools:** AWS Cloud Practitioner (2024), Git, GitHub, Vercel
+- **Also:** Tableau, data visualisation
 
-- 🔭 I’m currently working on **AI Agents and Advanced Cloud Integrations**.
-- 🌱 I’m exploring **Real-time Trading Applications and LLM Orchestration**.
-- 👯 I’m looking to collaborate on **innovative Web Dev, AI, and Open Source projects**.
-- 💬 Ask me about **React, FastAPI, Cloud Functions, or Data Visualization**.
-- ⚡ Fun fact: I come from a B.Com background and found my passion in code!
+## Featured projects
 
----
-
-### 🛠️ Tech Stack
-
-**Languages & Frameworks:**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
-**Databases & Cloud:**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**Tools:**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
----
-
-### 🏆 Featured Projects
-
-| Project | Description | Tech Stack |
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[🤖 AI Agent Web UI](https://github.com/NithinSajjanam/Ai-Agent.git)** | Browser-based AI interface with multi-LLM support (OpenAI, Gemini), automated workflows, and Docker. | React, FastAPI, Docker, OpenAI API |
-| **[💼 Job Board Portal](https://github.com/NithinSajjanam/Job-Board.git)** | Full-stack job portal with advanced filtering & pagination. Improved search efficiency by 40%. | MERN Stack (MongoDB, Express, React, Node.js) |
-| **[📈 Mini Trading Dashboard](https://github.com/NithinSajjanam/VirtualTradeX.git)** | Live trading dashboard featuring TradingView charts and real-time price updates. | React, WebSocket, TradingView API, Tailwind CSS |
-| **[🧠 NitiMind – AI Assistant](https://github.com/NithinSajjanam/NitiMind.git)** | Voice-enabled AI assistant built with Gemini API, featuring contextual memory. | Python, Gemini API, SpeechRecognition |
-| **[🌐 Portfolio Website](https://nityanandh.netlify.app/)** | Responsive, SEO-optimized portfolio scoring 90+ on Lighthouse. | React, Gatsby/Next.js, Framer Motion |
+| [Clinic Lead CRM](https://github.com/NithinSajjanam/clinic-crm) | Lead management CRM for clinics with dashboard, WhatsApp message templates and follow-up reminders. Live demo: https://clinic-lead-crm-nextjs.vercel.app/ | Next.js, React, TypeScript, Tailwind CSS, Vitest |
+| [AI Website Builder](https://github.com/NithinSajjanam/Ai-website-Builder) | Generates website code from a prompt, with live preview and export. | React, Vite, Tailwind CSS, Node.js, Express |
+| [LegislateAI](https://github.com/NithinSajjanam/legislateai) | AI legal assistant powered by Gemini. | React, Node.js, Express, Gemini API |
+| [Job Board](https://github.com/NithinSajjanam/Job-Board) | Job portal with login, dashboard, calendar and support chatbot. | React, React Router, Axios, Tailwind CSS |
+| [VirtualTradeX](https://github.com/NithinSajjanam/VirtualTradeX) | Mini trading dashboard with TradingView charts. | React, Tailwind CSS, TradingView widget |
+| [Interview Buddy AI](https://github.com/NithinSajjanam/interview-buddy-ai) | AI interview practice application. | TypeScript |
+| [AI Photo Coach](https://github.com/NithinSajjanam/aiphoto) | Analyses photo presentation and gives coaching feedback. | TypeScript, Node.js, AI APIs |
 
----
+## Background
 
-### 📜 Certifications
+- B.Com (Computer Applications), Satavahana University, 2024
+- AWS Cloud Practitioner, 2024
+- J.P. Morgan Software Engineering Virtual Experience, 2024
+- Founder-builder at NXT Softwares, building business applications including CRMs and AI applications
 
-- **AWS Cloud Practitioner** – Amazon (2024)
-- **Infosys Springboard - Website Development** – Infosys (2024) 
-- **Software Engineering Virtual Experience** – JP Morgan (2024)
-- **Become a Data Analyst** – LinkedIn Learning (2024)
+## Currently
 
----
+- Building and improving full-stack products with React, Next.js and TypeScript
+- Adding tests and production practices to my projects
+- Open to Full Stack / Front-End roles in Hyderabad, Bengaluru, Chennai, remote India, and international roles with visa sponsorship
 
+## Contact
 
-### 🌐 Let's Connect!
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/nityanandh-sajjanam-994543209/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:nnithin357@email.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://nityanandh.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=react&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <i>"Code is not just about solving problems, it's about creating impact."</i>
-</p>
+- Email: sajjanamnityanandh@gmail.com
+- LinkedIn: https://www.linkedin.com/in/nityanandh-sajjanam/
+- Portfolio: https://portfolio-woad-two-53.vercel.app/
